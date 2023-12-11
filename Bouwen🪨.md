@@ -18,7 +18,7 @@ ProTip: Gebruik bij elke stap console.log() om te controleren of alles werkt zoa
 
 ## Ontwerp 1
 > Css code 
-```
+```css
 a:nth-of-type(1) {
   background-color: pink;
 } 
@@ -26,7 +26,7 @@ a:nth-of-type(1).color {
   background-color: brown;
 ```
 > Javascript code
-```
+```js
 // Mijn code - button 1
 let frontend = document.querySelector('a:nth-of-type(1)')
 frontend.addEventListener('click', colorclick)
@@ -37,7 +37,7 @@ function colorclick(){
 ```
 ## Ontwerp 2
 > Css code
-```
+```css
 a:nth-of-type(2) {
   display: inline-flex;
   align-items: center;
@@ -51,7 +51,7 @@ a:nth-of-type(2).groter {
 }
 ```
 > Javascript
-```
+```js
 // button 2
 let design = document.querySelector('a:nth-of-type(2)')
 design.addEventListener('click', groterclick)
@@ -61,14 +61,14 @@ function groterclick(){
 ```
 ## Ontwerp 3
 > Css code
-```
+```css
 a:nth-of-type(3).turnaround {
   transform: rotate(360deg);
   transition: 1s;
 }
 ```
 > Javascript
-```
+```js
 // button 3
 let and = document.querySelector('a:nth-of-type(3)')
 and.addEventListener('mousemove', omdraaienouleh)
