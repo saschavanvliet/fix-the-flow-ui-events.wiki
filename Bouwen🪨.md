@@ -18,6 +18,7 @@ ProTip: Gebruik bij elke stap console.log() om te controleren of alles werkt zoa
 
 ## Ontwerp 1
 > Css code 
+
 ```css
 a:nth-of-type(1) {
   background-color: pink;
