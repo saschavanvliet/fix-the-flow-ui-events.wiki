@@ -79,7 +79,39 @@ function omdraaienouleh(){
 ```
 
 ## Ontwerp 4
+> Css code
+```css
+.popupding { 
+  display:none;
+  position: fixed;
+  color: black;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border: 1px solid gray;
+  background-color: pink;
+  padding: 12rem;
+  margin: 1rem;
+  transition: 0.3s;
+  max-width: 18em;
+  visibility: visible;
+  z-index: 999; /*de popup staat nu voor de andere elementen*/
+  border-radius: 2%;
+}
+.showpopupding{
+  display: block;
+}
 
+> Javascript code
+```js
+// button 4
+let development = document.querySelector('a:nth-of-type(4)')
+let popupding = document.querySelector('div.popupding')
+development.addEventListener('click', popupouleh)
+function popupouleh(){
+  popupding.classList.toggle('showpopupding')
+}
+```
 ## Ontwerp 5
 
 ## Ontwerp 6
