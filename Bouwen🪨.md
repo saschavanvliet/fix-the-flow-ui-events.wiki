@@ -36,8 +36,46 @@ function colorclick(){
 }
 ```
 ## Ontwerp 2
-
+Css code
+```
+a:nth-of-type(2) {
+  display: inline-flex;
+  align-items: center;
+  background-color: greenyellow;
+  transition: 1s .1s ease;
+} 
+a:nth-of-type(2).groter {
+  padding: .4em 5em .4em 5em;
+  border-radius: 2em;
+  height: 10em;
+}
+```
+Javascript
+```
+// button 2
+let design = document.querySelector('a:nth-of-type(2)')
+design.addEventListener('click', groterclick)
+function groterclick(){
+  design.classList.toggle('groter')
+}
+```
 ## Ontwerp 3
+Css code
+```
+a:nth-of-type(3).turnaround {
+  transform: rotate(360deg);
+  transition: 1s;
+}
+```
+Javascript
+```
+// button 3
+let and = document.querySelector('a:nth-of-type(3)')
+and.addEventListener('mousemove', omdraaienouleh)
+function omdraaienouleh(){
+  and.classList.toggle('turnaround')
+}
+```
 
 ## Ontwerp 4
 
