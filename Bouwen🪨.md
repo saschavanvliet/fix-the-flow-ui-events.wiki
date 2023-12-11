@@ -26,7 +26,7 @@ a:nth-of-type(1) {
 a:nth-of-type(1).color {
   background-color: brown;
 ```
-Javascript code
+> Javascript code
 ```
 // Mijn code - button 1
 let frontend = document.querySelector('a:nth-of-type(1)')
