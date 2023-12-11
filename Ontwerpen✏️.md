@@ -9,3 +9,21 @@ Maak een breakdown om te onderzoeken welke JS en CSS je nodig hebt.
 - Foto eerste breakdownschets - 
 
 Voor het eerste ontwerp wilde ik graag de kleur veranderen als je er op klikt. Dit heb ik ontwerp heb ik op papier gezet en de mini-interactie die plaatsvindt kan je zien in de breakdownschets. 
+
+## Ontwerp 2
+
+## Ontwerp 3
+
+## Ontwerp 4
+
+## Ontwerp 5
+
+## Ontwerp 6
+
+## Ontwerp 7
+
+## Ontwerp 8
+
+## Ontwerp 9
+
+## Ontwerp 10
