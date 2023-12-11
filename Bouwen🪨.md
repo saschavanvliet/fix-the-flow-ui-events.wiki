@@ -1,3 +1,4 @@
+# Bouwen ontwerpen algemene uitleg
 Implementeer de interactie door /assets/script/main.js en /assets/style/style.css aan te vullen met jouw code. N.B.: Denk telkens na over een nieuwe .class en variabelen namen zodat je eerder gemaakte code niet breekt!
 
 Aanpak
@@ -13,8 +14,6 @@ In JavaScript
 3. Gebruik in JavaScript ```naam.addEventListener()``` om een event aan een element te koppelen;
 4. Gebruik in JavaScript ```naam.classList.toggle()``` om een andere class aan een element toe te voegen.
 ProTip: Gebruik bij elke stap console.log() om te controleren of alles werkt zoals je verwacht dat het werkt.
-
-# Bouwen ontwerpen algemene uitleg
 
 
 ## Ontwerp 1
