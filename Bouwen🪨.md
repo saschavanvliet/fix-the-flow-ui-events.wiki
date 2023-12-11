@@ -36,7 +36,7 @@ function colorclick(){
 }
 ```
 ## Ontwerp 2
-Css code
+> Css code
 ```
 a:nth-of-type(2) {
   display: inline-flex;
@@ -50,7 +50,7 @@ a:nth-of-type(2).groter {
   height: 10em;
 }
 ```
-Javascript
+> Javascript
 ```
 // button 2
 let design = document.querySelector('a:nth-of-type(2)')
@@ -60,14 +60,14 @@ function groterclick(){
 }
 ```
 ## Ontwerp 3
-Css code
+> Css code
 ```
 a:nth-of-type(3).turnaround {
   transform: rotate(360deg);
   transition: 1s;
 }
 ```
-Javascript
+> Javascript
 ```
 // button 3
 let and = document.querySelector('a:nth-of-type(3)')
