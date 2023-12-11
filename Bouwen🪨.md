@@ -13,3 +13,43 @@ In JavaScript
 3. Gebruik in JavaScript ```naam.addEventListener()``` om een event aan een element te koppelen;
 4. Gebruik in JavaScript ```naam.classList.toggle()``` om een andere class aan een element toe te voegen.
 ProTip: Gebruik bij elke stap console.log() om te controleren of alles werkt zoals je verwacht dat het werkt.
+
+# Bouwen ontwerpen algemene uitleg
+
+
+## Ontwerp 1
+> Css code 
+```
+a:nth-of-type(1) {
+  background-color: pink;
+} 
+a:nth-of-type(1).color {
+  background-color: brown;
+```
+Javascript code
+```
+// Mijn code - button 1
+let frontend = document.querySelector('a:nth-of-type(1)')
+frontend.addEventListener('click', colorclick)
+function colorclick(){
+  frontend.classList.toggle('color')
+  console.log
+}
+```
+## Ontwerp 2
+
+## Ontwerp 3
+
+## Ontwerp 4
+
+## Ontwerp 5
+
+## Ontwerp 6
+
+## Ontwerp 7
+
+## Ontwerp 8
+
+## Ontwerp 9
+
+## Ontwerp 10
