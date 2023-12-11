@@ -80,9 +80,11 @@ function omdraaienouleh(){
 
 ## Ontwerp 4
 > Css code
+
+Hier zie je hoe ik de popup heb gestijld die door het implementeren van javascript tevoorschijn komt. Ik heb eerst een div aangemaakt in html met 'popupding' (```<div class="popupding">hoi</div>```) en deze wordt eerst in css op '```display: none```' gezet. Vervolgens komt deze door javascript tevoorschijn door '```display: block```'.
 ```css
 .popupding { 
-  display:none;
+  display: none; /*eerst is de popup niet te zien*/
   position: fixed;
   color: black;
   top: 50%;
@@ -98,11 +100,14 @@ function omdraaienouleh(){
   z-index: 999; /*de popup staat nu voor de andere elementen*/
   border-radius: 2%;
 }
-.showpopupding{
+.showpopupding { /*nu is de popup wel te zien*/
   display: block;
 }
 ```
 > Javascript code
+
+Hier zie je dat ik eerst twee dingen oproep aan de hand van een querySelector. Ik pak eerst de button erbij en vervolgens wil ik graag de div aanspreken die ik heb aangemaakt in css. Vervolgens zie je dat ik gebruik maak van een addEventlistener waarbij ik een klikfunctie op de button/link zet. Nu maak ik een function aan die ik 'popupouleh' noem. Aan de hand van deze functie wil ik ervoor zorgen dat de popup tevoorschijn komt. Dit doe ik door een classlist.toggle toe te voegen op de div 'popupding' en ik maak hierbij een class aan genaamd: showpopupding. Hierdoor komt dus de class showpopupding tevoorschijn wanneer er op de button geklikt wordt. Je moet er dus wel voor zorgen dat je een aparte div aanmaakt op de button, want anders wordt de button zelf veranderd (in plaats van dat je de button gewoon hetzelfde wil houden). Deze fout maakte ik namelijk eerst, want de button veranderde in de popup en verdween in de lijst met buttons.
+
 ```js
 // button 4
 let development = document.querySelector('a:nth-of-type(4)')
