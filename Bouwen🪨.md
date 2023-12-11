@@ -106,7 +106,7 @@ Hier zie je hoe ik de popup heb gestijld die door het implementeren van javascri
 ```
 > Javascript code
 
-Hier zie je dat ik eerst twee dingen oproep aan de hand van een querySelector. Ik pak eerst de button erbij en vervolgens wil ik graag de div aanspreken die ik heb aangemaakt in css. Vervolgens zie je dat ik gebruik maak van een addEventlistener waarbij ik een klikfunctie op de button/link zet. Nu maak ik een function aan die ik 'popupouleh' noem. Aan de hand van deze functie wil ik ervoor zorgen dat de popup tevoorschijn komt. Dit doe ik door een classlist.toggle toe te voegen op de div 'popupding' en ik maak hierbij een class aan genaamd: showpopupding. Hierdoor komt dus de class showpopupding tevoorschijn wanneer er op de button geklikt wordt. Je moet er dus wel voor zorgen dat je een aparte div aanmaakt op de button, want anders wordt de button zelf veranderd (in plaats van dat je de button gewoon hetzelfde wil houden). Deze fout maakte ik namelijk eerst, want de button veranderde in de popup en verdween in de lijst met buttons.
+Hier zie je dat ik eerst twee dingen heb opgeroepen aan de hand van een querySelector. Ik pakte eerst de button erbij en vervolgens wilde ik graag de div aanspreken die ik heb aangemaakt in css. Vervolgens zie je dat ik gebruik heb gemaakt van een addEventlistener waarbij ik een klikfunctie op de button/link gezet heb. Daarna maakte ik een function aan die ik 'popupouleh' noemde. Aan de hand van deze functie wilde ik ervoor zorgen dat de popup tevoorschijn kwam. Dit deed ik door een classlist.toggle toe te voegen op de div 'popupding' en hierbij maakte ik een class aan genaamd: showpopupding. Hierdoor komt dus de class showpopupding tevoorschijn wanneer er op de button geklikt wordt. Je moet er dus wel voor zorgen dat je een aparte div aanmaakt op de button, want anders wordt de button zelf veranderd (in plaats van dat je de button gewoon hetzelfde wil houden). Deze fout maakte ik namelijk eerst, want de button veranderde in de popup en verdween in de lijst met buttons.
 
 ```js
 // button 4
@@ -118,7 +118,26 @@ function popupouleh(){
 }
 ```
 ## Ontwerp 5
+> Css code
 
+In css heb ik ervoor gezorgd dat de button naar de rechterkant wordt verplaatst door gebruik te maken van de transform functie. Hierbij heb ik een translate toegevoegd waardoor de button op de x-as met 10 em naar de rechterkant verplaatst wordt.
+```css
+a:nth-of-type(5).gone {
+  transform: translateX(10em)
+}
+```
+> Javascript code
+
+Met Javascript heb ik het voor elkaar gekregen om door een soort hover (mousemove) de button naar rechts te krijgen. Allereerst heb ik de  button via de querySelector aangesproken om vervolgens met een addEventlistener een mousemove toe te voegen. Daarna heb ik een function aangemaakt met de variabele 'gone' en deze variabele heb ik in css zo gestijld dat deze verschoven wordt. De functie die in css is gemaakt wordt na de 'mousemove' dus uitgevoerd. Ten slotte heb ik nog een 'console.log' uitgevoerd om te kijken of de juiste link wordt aangesproken.
+```js
+// button 5
+let sprint5 = document.querySelector('a:nth-of-type(5)')
+sprint5.addEventListener('mousemove', weg)
+function weg(){
+  sprint5.classList.toggle('gone')
+  console.log(sprint5)
+}
+```
 ## Ontwerp 6
 
 ## Ontwerp 7
