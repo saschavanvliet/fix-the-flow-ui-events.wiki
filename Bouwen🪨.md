@@ -63,6 +63,10 @@ function groterclick(){
   design.classList.toggle('groter')
 }
 ```
+<img width="130" alt="image" src="https://github.com/saschavanvliet/fix-the-flow-ui-events/assets/144007519/aa27bb18-0031-4041-9734-844e2f6acf1f">
+
+<img width="340" alt="image" src="https://github.com/saschavanvliet/fix-the-flow-ui-events/assets/144007519/b50c8d28-eda6-43cb-8968-1feb9b809cea">
+
 ## Ontwerp 3
 > Css code
 ```css
@@ -71,9 +75,6 @@ a:nth-of-type(3).turnaround {
   transition: 1s;
 }
 ```
-<img width="130" alt="image" src="https://github.com/saschavanvliet/fix-the-flow-ui-events/assets/144007519/aa27bb18-0031-4041-9734-844e2f6acf1f">
-<img width="340" alt="image" src="https://github.com/saschavanvliet/fix-the-flow-ui-events/assets/144007519/b50c8d28-eda6-43cb-8968-1feb9b809cea">
-
 > Javascript
 ```js
 // button 3
