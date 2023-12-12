@@ -238,6 +238,63 @@ function vorm(){
 <img width="99" alt="image" src="https://github.com/saschavanvliet/fix-the-flow-ui-events/assets/144007519/a0a10e1c-70d4-42ff-b9f4-ceef2d47436e">
 
 ## Ontwerp 8
+> Css code
+
+yuh
+```css
+.nobigmama {
+  display: none; /*eerst is de popup niet te zien*/
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--secondary);
+  color: var(--highlight-primary);
+  border: var(--line) solid var(--highlight-primary);
+  border-radius: 12%;
+  padding: 12rem;
+  margin: 1rem;
+  transition: 0.3s;
+  max-width: 18em;
+  visibility: visible;
+  z-index: 999; /*de popup staat nu voor de andere elementen*/
+  animation-name: nobigmama;
+  animation: nobigmama 3s infinite alternate;
+  transition: rotate 0.5;
+}
+
+@keyframes nobigmama{
+  25%{
+    transform: rotate(90deg);
+  }
+  50%{
+    transform: rotate(180deg);
+  }
+  75%{
+    transform: rotate(270deg);
+  }
+  100%{
+    transform: rotate(360deg);
+  }
+}
+
+.bigmama {
+  display: block;
+}
+```
+> Javascript code
+
+```js
+// button 8
+let flow = document.querySelector('a:nth-of-type(8)')
+let nobigmama = document.querySelector('div.nobigmama')
+flow.addEventListener('click', groteryuh)
+function groteryuh(){
+  nobigmama.classList.toggle('bigmama')
+}
+```
+<img width="103" alt="image" src="https://github.com/saschavanvliet/fix-the-flow-ui-events/assets/144007519/fa796121-970e-4755-831e-665248d62737">
+<img width="488" alt="image" src="https://github.com/saschavanvliet/fix-the-flow-ui-events/assets/144007519/33bad9c2-cb53-48c3-9132-133c1ef9664c">
 
 ## Ontwerp 9
 
