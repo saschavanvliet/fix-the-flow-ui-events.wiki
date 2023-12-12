@@ -338,3 +338,47 @@ function kiekeboe(){
 <img width="268" alt="image" src="https://github.com/saschavanvliet/fix-the-flow-ui-events/assets/144007519/7bb1c539-79ee-47be-8254-602d4b3f7927">
 
 ## Ontwerp 10
+> Css code
+
+```css
+a:nth-of-type(10) {
+  background-color: yellow;
+  color: black;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(200px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.kaaseerst {
+  display: none;
+}
+
+.kaas1 {
+  font-size: 24px;
+  font-weight: bold;
+  animation: slideIn 1s ease-out; /* 1s is de duur van de animatie */
+  color: yellow;
+  font-size: 200px;
+}
+```
+> Javascript
+
+```js
+// button 10
+let interface = document.querySelector('a:nth-of-type(10)')
+let kaas1 = document.querySelector('.kaas1')
+interface.addEventListener('mouseover', breincelweg)
+function breincelweg(){
+  kaas1.classList.toggle('kaas1')
+}
+```
+<img width="359" alt="image" src="https://github.com/saschavanvliet/fix-the-flow-ui-events/assets/144007519/1543bae1-9934-4c53-946f-5f96f4e4fc69">
+<img width="455" alt="image" src="https://github.com/saschavanvliet/fix-the-flow-ui-events/assets/144007519/eea84727-f4a6-4d82-a11e-d71ffd7ea0d2">
