@@ -201,6 +201,41 @@ function colorchange(){
 <img width="85" alt="image" src="https://github.com/saschavanvliet/fix-the-flow-ui-events/assets/144007519/f1b67315-1a2a-4b26-ac1f-fb2cea66550c">
 
 ## Ontwerp 7
+> Css code
+
+yuh
+```css
+a:nth-of-type(7).square {
+  cursor:grab;
+  color: pink;
+    animation-name: square;
+    animation-duration: 2s;
+  }
+  
+  @keyframes square{
+    50%{
+      border-radius: 8px; 
+    }
+    0%{
+      background-color:rgb(244, 78, 78)
+    }
+    50%{
+      background-color: aliceblue;
+    }
+  } 
+```
+> Javascript code
+
+yuh
+```js
+let the = document.querySelector('a:nth-of-type(7)')
+the.addEventListener('dblclick', vorm)
+function vorm(){
+  the.classList.toggle('square')
+}
+```
+<img width="97" alt="image" src="https://github.com/saschavanvliet/fix-the-flow-ui-events/assets/144007519/f1b16fa7-89a2-4858-bbaa-af43e9c27cd3">
+<img width="99" alt="image" src="https://github.com/saschavanvliet/fix-the-flow-ui-events/assets/144007519/a0a10e1c-70d4-42ff-b9f4-ceef2d47436e">
 
 ## Ontwerp 8
 
