@@ -297,5 +297,44 @@ function groteryuh(){
 <img width="488" alt="image" src="https://github.com/saschavanvliet/fix-the-flow-ui-events/assets/144007519/33bad9c2-cb53-48c3-9132-133c1ef9664c">
 
 ## Ontwerp 9
+> Css code
+
+```<img class="smeagol" src="assets/kisspng-the-lord-of-the-rings-the-fellowship-of-the-ring-lord-of-the-rings-5ac4e445319fa4.9946379215228529332033.png"></img>```
+
+
+```css
+img {
+  display: none;
+}
+
+.smeagol {
+display: none;
+position: fixed;
+top: 50%;
+left: 50%;
+transform: translate(-50%,-50%);
+z-index: 2;
+transition: 1s 1s ease;
+}
+
+.smeagolshow {
+  display: block;
+  position: relative;
+  left: 2em;
+}
+```
+> Javascript code
+
+```js
+// button 9
+let user = document.querySelector('a:nth-of-type(9)')
+let smeagol = document.querySelector('.smeagol')
+user.addEventListener('mousemove', kiekeboe)
+function kiekeboe(){
+  smeagol.classList.toggle('smeagolshow')
+}
+```
+<img width="100" alt="image" src="https://github.com/saschavanvliet/fix-the-flow-ui-events/assets/144007519/ab69cf42-d410-4b1f-808c-78fe7a3ac485">
+<img width="268" alt="image" src="https://github.com/saschavanvliet/fix-the-flow-ui-events/assets/144007519/7bb1c539-79ee-47be-8254-602d4b3f7927">
 
 ## Ontwerp 10
