@@ -139,7 +139,38 @@ function weg(){
 }
 ```
 ## Ontwerp 6
+> Css code
 
+
+```css
+a:nth-of-type(6) {
+  background-color: var(--highlight-primary);
+  color: var(--secondary);
+}
+
+@keyframes disco {
+  0% {
+      background-color: pink;
+  }
+  25% {
+      background-color: rgb(244, 78, 78);
+  }
+  50% {
+      background-color: rgb(42, 145, 10);
+  }
+  75% {
+      background-color: rgb(12, 75, 202);
+  }
+  100% {
+      background-color: pink;
+  }
+}
+
+a:nth-of-type(6).clown {
+  animation: disco 0.5s infinite alternate;
+  transition: background-color 0.5s ease-out;
+}
+```
 ## Ontwerp 7
 
 ## Ontwerp 8
