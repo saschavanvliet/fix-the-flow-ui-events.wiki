@@ -1,8 +1,5 @@
-Je onderzoekt kort welke interactie je nu gaat maken en denkt alvast na over hoe je dat zou kunnen doen.
+Ik heb allereerst geanalyseerd wat de bedoeling was van de opdracht. Ik heb bronnen bekeken om te zien hoe ik de javascript code op moest zetten. Bij elke interactie die ik ga maken maak ik een korte breakdownschets en deze is te vinden in de ontwerpfase. Ik heb de repository geforkt naar mijn eigen Github account.
 
-Aanpak
-(Eerste keer) Fork deze repository naar jouw eigen GitHub account;
-Bedenk een interactie die aan de beurt is, kies het UI event waarop deze interactie moet plaatsvinden;
-Bepaal de stappen die je neemt bij ontwerpen, bouwen, integreren en testen. Gebruik onderstaande bronnen om grip te krijgen op wat je aan het doen bent.
+Zie hier de bron die ik gebruikt heb om de mouse events te maken:
 
-Welke bronnen heb ik gebruikt?
+https://www.kirupa.com/html5/mouse_events_in_javascript.htm
