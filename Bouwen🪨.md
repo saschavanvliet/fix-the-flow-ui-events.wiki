@@ -140,8 +140,8 @@ function weg(){
 ```
 ## Ontwerp 6
 > Css code
-Bij deze button wilde ik graag gebruik maken van keyframes. Ik heb deze in mijn code geintegreerd door ze aan te maken aan de hand van percentages. Vervolgens heb ik kleuren toegevoegd en in css heb ik ervoor gezorgd dat de kleuren telkens veranderen als een soort disco.
 
+Bij deze button wilde ik graag gebruik maken van keyframes. Ik heb deze in mijn code geintegreerd door ze aan te maken aan de hand van percentages. Vervolgens heb ik kleuren toegevoegd en in css heb ik ervoor gezorgd dat de kleuren telkens veranderen als een soort disco.
 ```css
 a:nth-of-type(6) {
   background-color: var(--highlight-primary);
@@ -172,8 +172,8 @@ a:nth-of-type(6).clown {
 }
 ```
 > Javascript code
-Om de disco te activeren heb je Javascript nodig. Ik heb de button aangeroepen met de querySelector om vervolgens een event toe te voegen (mousemove) en de functie die ik in css heb gemaakt (de animatie van de disco) wordt geactiveerd door een classlist toggle toe te voegen.
 
+Om de disco te activeren heb je Javascript nodig. Ik heb de button aangeroepen met de querySelector om vervolgens een event toe te voegen (mousemove) en de functie die ik in css heb gemaakt (de animatie van de disco) wordt geactiveerd door een classlist toggle toe te voegen.
 ```js
 // button 6
 let fix = document.querySelector('a:nth-of-type(6)')
