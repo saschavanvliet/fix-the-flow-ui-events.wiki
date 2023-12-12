@@ -36,6 +36,9 @@ function colorclick(){
   console.log
 }
 ```
+<img width="158" alt="image" src="https://github.com/saschavanvliet/fix-the-flow-ui-events/assets/144007519/9eac28ec-fba8-44fb-a116-32316ba53850">
+<img width="149" alt="image" src="https://github.com/saschavanvliet/fix-the-flow-ui-events/assets/144007519/ac47dbb1-f2a7-4735-9a07-363c49092ddf">
+
 ## Ontwerp 2
 > Css code
 ```css
@@ -68,6 +71,9 @@ a:nth-of-type(3).turnaround {
   transition: 1s;
 }
 ```
+<img width="130" alt="image" src="https://github.com/saschavanvliet/fix-the-flow-ui-events/assets/144007519/aa27bb18-0031-4041-9734-844e2f6acf1f">
+<img width="340" alt="image" src="https://github.com/saschavanvliet/fix-the-flow-ui-events/assets/144007519/b50c8d28-eda6-43cb-8968-1feb9b809cea">
+
 > Javascript
 ```js
 // button 3
@@ -77,6 +83,8 @@ function omdraaienouleh(){
   and.classList.toggle('turnaround')
 }
 ```
+<img width="76" alt="image" src="https://github.com/saschavanvliet/fix-the-flow-ui-events/assets/144007519/8bdc87c7-4245-4ffc-9b43-d83173a33092">
+<img width="71" alt="image" src="https://github.com/saschavanvliet/fix-the-flow-ui-events/assets/144007519/d82cd781-5632-4861-a8f3-980d3a9d9658">
 
 ## Ontwerp 4
 > Css code
@@ -117,6 +125,9 @@ function popupouleh(){
   popupding.classList.toggle('showpopupding')
 }
 ```
+<img width="197" alt="image" src="https://github.com/saschavanvliet/fix-the-flow-ui-events/assets/144007519/06622f66-1a54-4960-966d-ed3658b5cc1f">
+<img width="370" alt="image" src="https://github.com/saschavanvliet/fix-the-flow-ui-events/assets/144007519/c68fdb91-0f8d-4537-8c35-42f43355910e">
+
 ## Ontwerp 5
 > Css code
 
@@ -138,6 +149,9 @@ function weg(){
   console.log(sprint5)
 }
 ```
+<img width="230" alt="image" src="https://github.com/saschavanvliet/fix-the-flow-ui-events/assets/144007519/a87e4428-e7c7-4a17-af8d-a32ffc2baaa1">
+<img width="304" alt="image" src="https://github.com/saschavanvliet/fix-the-flow-ui-events/assets/144007519/c8bf3515-34dc-4e4e-8bce-257c30bace85">
+
 ## Ontwerp 6
 > Css code
 
@@ -182,6 +196,10 @@ function colorchange(){
   fix.classList.toggle('clown')
 }
 ```
+<img width="91" alt="image" src="https://github.com/saschavanvliet/fix-the-flow-ui-events/assets/144007519/16f73853-d991-4bcd-b962-c2108dda24c8">
+<img width="84" alt="image" src="https://github.com/saschavanvliet/fix-the-flow-ui-events/assets/144007519/4afc1365-22e8-47f4-b8f8-95bca85c0465">
+<img width="85" alt="image" src="https://github.com/saschavanvliet/fix-the-flow-ui-events/assets/144007519/f1b67315-1a2a-4b26-ac1f-fb2cea66550c">
+
 ## Ontwerp 7
 
 ## Ontwerp 8
